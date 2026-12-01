@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8A2E8"/>
+      <stop offset="100%" stop-color="#E6D6F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="150" r="70" fill="#FBF8FF" opacity="0.9"/>
+  <rect x="80" y="260" width="240" height="140" rx="70" fill="#FBF8FF" opacity="0.9"/>
+  <text x="200" y="385" text-anchor="middle" fill="#352344" font-family="sans-serif" font-size="13" font-weight="600">Deepika PS — replace with your photo</text>
+</svg>
